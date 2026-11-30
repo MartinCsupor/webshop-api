@@ -1,0 +1,72 @@
+[
+    {
+        "name": "Vezeték nélküli egér",
+        "price": 7990,
+        "stock": 40,
+        "category": "Számítástechnika",
+        "description": "Ergonomikus, 2.4 GHz-es vezeték nélküli egér."
+    },
+    {
+        "name": "Mechanikus billentyűzet",
+        "price": 24990,
+        "stock": 15,
+        "category": "Számítástechnika",
+        "description": "Kék kapcsolós, háttérvilágítású billentyűzet."
+    },
+    {
+        "name": "USB-C hub",
+        "price": 12990,
+        "stock": 25,
+        "category": "Számítástechnika",
+        "description": "6 portos USB-C elosztó HDMI kimenettel."
+    },
+    {
+        "name": "Bluetooth fejhallgató",
+        "price": 18990,
+        "stock": 30,
+        "category": "Hangtechnika",
+        "description": "Zajszűrős, összecsukható fejhallgató."
+    },
+    {
+        "name": "Hordozható hangszóró",
+        "price": 14990,
+        "stock": 20,
+        "category": "Hangtechnika",
+        "description": "Vízálló bluetooth hangszóró, 12 óra üzemidő."
+    },
+    {
+        "name": "Vezeték nélküli fülhallgató",
+        "price": 22990,
+        "stock": 35,
+        "category": "Hangtechnika",
+        "description": "Töltődobozos, true wireless fülhallgató."
+    },
+    {
+        "name": "Kávéfőző",
+        "price": 29990,
+        "stock": 10,
+        "category": "Háztartás",
+        "description": "Programozható filteres kávéfőző."
+    },
+    {
+        "name": "Vízforraló",
+        "price": 8990,
+        "stock": 50,
+        "category": "Háztartás",
+        "description": "1,7 literes rozsdamentes vízforraló."
+    },
+    {
+        "name": "Hátizsák",
+        "price": 11990,
+        "stock": 45,
+        "category": "Kiegészítők",
+        "description": "Vízálló laptoptartós hátizsák."
+    },
+    {
+        "name": "Termosz palack",
+        "price": 4990,
+        "stock": 0,
+        "category": "Kiegészítők",
+        "description": "500 ml-es duplafalú termosz."
+    }
+]

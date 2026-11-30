@@ -1,0 +1,20 @@
+[
+    {
+        "name": "Kovács Anna",
+        "email": "admin@webshop.hu",
+        "password": "Admin123!",
+        "role": "admin"
+    },
+    {
+        "name": "Nagy Péter",
+        "email": "peter.nagy@webshop.hu",
+        "password": "Dolgozo123!",
+        "role": "user"
+    },
+    {
+        "name": "Szabó Réka",
+        "email": "reka.szabo@webshop.hu",
+        "password": "Dolgozo456!",
+        "role": "user"
+    }
+]

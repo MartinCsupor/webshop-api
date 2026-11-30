@@ -1,0 +1,58 @@
+[
+    {
+        "name": "Tóth Gábor",
+        "email": "gabor.toth@example.com",
+        "phone": "+36 30 111 2233",
+        "city": "Budapest",
+        "address": "Váci út 12."
+    },
+    {
+        "name": "Horváth Éva",
+        "email": "eva.horvath@example.com",
+        "phone": "+36 20 222 3344",
+        "city": "Debrecen",
+        "address": "Piac utca 5."
+    },
+    {
+        "name": "Varga László",
+        "email": "laszlo.varga@example.com",
+        "phone": "+36 70 333 4455",
+        "city": "Szeged",
+        "address": "Kárász utca 8."
+    },
+    {
+        "name": "Kiss Zsuzsanna",
+        "email": "zsuzsanna.kiss@example.com",
+        "phone": "+36 30 444 5566",
+        "city": "Pécs",
+        "address": "Király utca 21."
+    },
+    {
+        "name": "Molnár Dávid",
+        "email": "david.molnar@example.com",
+        "phone": "+36 20 555 6677",
+        "city": "Győr",
+        "address": "Baross út 3."
+    },
+    {
+        "name": "Farkas Nóra",
+        "email": "nora.farkas@example.com",
+        "phone": "+36 70 666 7788",
+        "city": "Miskolc",
+        "address": "Széchenyi utca 17."
+    },
+    {
+        "name": "Papp Bence",
+        "email": "bence.papp@example.com",
+        "phone": "+36 30 777 8899",
+        "city": "Baja",
+        "address": "Szent István tér 4."
+    },
+    {
+        "name": "Lukács Mária",
+        "email": "maria.lukacs@example.com",
+        "phone": "+36 20 888 9900",
+        "city": "Kecskemét",
+        "address": "Kossuth tér 9."
+    }
+]
